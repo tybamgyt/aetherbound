@@ -1,0 +1,10 @@
+{
+ "item.aether.aether_crystal": "Aether Crystal",
+ "item.aether.pyro_sword": "Emberfang",
+ "item.aether.frost_sword": "Frostpetal",
+ "item.aether.storm_sword": "Stormcaller",
+ "block.aether.crystal_ore": "Aether Crystal Ore",
+ "block.aether.rune_stone": "Rune Stone",
+ "block.aether.altar": "Warden Altar",
+ "itemGroup.aether": "Aetherbound"
+}

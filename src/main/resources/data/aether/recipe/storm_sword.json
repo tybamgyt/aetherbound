@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "C",
+  "M",
+  "S"
+ ],
+ "key": {
+  "C": "aether:aether_crystal",
+  "M": "minecraft:copper_block",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "aether:storm_sword",
+  "count": 1
+ }
+}

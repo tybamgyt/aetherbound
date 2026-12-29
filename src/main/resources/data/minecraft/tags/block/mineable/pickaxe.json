@@ -1,0 +1,8 @@
+{
+ "replace": false,
+ "values": [
+  "aether:crystal_ore",
+  "aether:rune_stone",
+  "aether:altar"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " C ",
+  "BBB",
+  "B B"
+ ],
+ "key": {
+  "C": "aether:aether_crystal",
+  "B": "minecraft:stone_bricks"
+ },
+ "result": {
+  "id": "aether:altar",
+  "count": 1
+ }
+}
